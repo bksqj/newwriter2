@@ -1,0 +1,7 @@
+.env
+*.session
+*.session-journal
+news_bot.db
+backups/
+__pycache__/
+*.pyc
